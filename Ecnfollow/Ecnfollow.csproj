@@ -1,0 +1,573 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{644544D3-5231-46AC-8403-B5675228D871}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Ecnfollow</RootNamespace>
+    <AssemblyName>Ecnfollow</AssemblyName>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>false</MapFileExtensions>
+    <UpdateUrl>\\172.30.80.10\FileServer\0000_Common\4.PE%28PDE%29 to other\Phan mem\checksheet_elec\</UpdateUrl>
+    <ProductName>Checksheet_elec</ProductName>
+    <PublisherName>Canon electronics viet nam</PublisherName>
+    <SuiteName>PDE dept</SuiteName>
+    <OpenBrowserOnPublish>false</OpenBrowserOnPublish>
+    <AutorunEnabled>true</AutorunEnabled>
+    <ApplicationRevision>14</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>0</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>12424D7349AAA972A333492ED83007BAE68B1DC5</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>Ecnfollow_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>icons8_check_document.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AdvancedDataGridView, Version=1.2.30113.17, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\DG.AdvancedDataGridView.1.2.30113.17\lib\net40\AdvancedDataGridView.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus, Version=7.5.3.0, Culture=neutral, PublicKeyToken=ea159fdaa78159a1, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.7.5.3\lib\net462\EPPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus.Interfaces, Version=7.5.0.0, Culture=neutral, PublicKeyToken=a694d7f3b0907a61, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.Interfaces.7.5.0\lib\net462\EPPlus.Interfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus.System.Drawing, Version=7.5.0.0, Culture=neutral, PublicKeyToken=2308d35469c9bac0, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.System.Drawing.7.5.0\lib\net462\EPPlus.System.Drawing.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IO.RecyclableMemoryStream, Version=3.0.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IO.RecyclableMemoryStream.3.0.1\lib\netstandard2.0\Microsoft.IO.RecyclableMemoryStream.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="SunnyUI">
+      <HintPath>..\..\..\..\ui new\Chu ky dien tu\approved_auto\bin\Debug\SunnyUI.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Annotations, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ComponentModel.Annotations.5.0.0\lib\net461\System.ComponentModel.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing.Common, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Drawing.Common.8.0.4\lib\net462\System.Drawing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Dao\checksheet_dao.cs" />
+    <Compile Include="Dao\DataProvider.cs" />
+    <Compile Include="Dao\ECN_dao.cs" />
+    <Compile Include="DTO\danhsachtailieu.cs" />
+    <Compile Include="DTO\danhsachtailieu_dto.cs" />
+    <Compile Include="DTO\Dept.cs" />
+    <Compile Include="DTO\ds_part.cs" />
+    <Compile Include="DTO\ds_thitruong.cs" />
+    <Compile Include="DTO\nguoi_nhan.cs" />
+    <Compile Include="DTO\noidung_check.cs" />
+    <Compile Include="DTO\noidungxacnhan_dto.cs" />
+    <Compile Include="DTO\noidung_vs_nguoinhan.cs" />
+    <Compile Include="ECN\cancel_ECN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ECN\cancel_ECN.Designer.cs">
+      <DependentUpon>cancel_ECN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\Create_tailieu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ECN\Create_tailieu.Designer.cs">
+      <DependentUpon>Create_tailieu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\Ds_ECN.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ECN\Ds_ECN.Designer.cs">
+      <DependentUpon>Ds_ECN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\ds_tailieu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ECN\ds_tailieu.Designer.cs">
+      <DependentUpon>ds_tailieu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\ds_des.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ECN\ds_des.Designer.cs">
+      <DependentUpon>ds_des.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\F_Dangky.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ECN\F_Dangky.Designer.cs">
+      <DependentUpon>F_Dangky.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\F_hinhanh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ECN\F_hinhanh.Designer.cs">
+      <DependentUpon>F_hinhanh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\F_phanhoithongtin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ECN\F_phanhoithongtin.Designer.cs">
+      <DependentUpon>F_phanhoithongtin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\F_Phathanhtailieu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ECN\F_Phathanhtailieu.Designer.cs">
+      <DependentUpon>F_Phathanhtailieu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\Partno.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ECN\Partno.Designer.cs">
+      <DependentUpon>Partno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\suangaydukienapdung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ECN\suangaydukienapdung.Designer.cs">
+      <DependentUpon>suangaydukienapdung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\thitruong.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ECN\thitruong.Designer.cs">
+      <DependentUpon>thitruong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\view_file_ecn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ECN\view_file_ecn.Designer.cs">
+      <DependentUpon>view_file_ecn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\xn_thitruong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ECN\xn_thitruong.Designer.cs">
+      <DependentUpon>xn_thitruong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="F_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="F_Login.Designer.cs">
+      <DependentUpon>F_Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="F_Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="F_Main.Designer.cs">
+      <DependentUpon>F_Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\F_canxuly.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ECN\F_canxuly.Designer.cs">
+      <DependentUpon>F_canxuly.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ECN\F_Tiendo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ECN\F_Tiendo.Designer.cs">
+      <DependentUpon>F_Tiendo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Home\Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Home\Dashboard.Designer.cs">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Home\Dashboard_MGup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Home\Dashboard_MGup.Designer.cs">
+      <DependentUpon>Dashboard_MGup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PDE\ds_tailieuphathanh.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PDE\ds_tailieuphathanh.Designer.cs">
+      <DependentUpon>ds_tailieuphathanh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PDE\F_CanxulyPDE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PDE\F_CanxulyPDE.Designer.cs">
+      <DependentUpon>F_CanxulyPDE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PDE\nd_check.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PDE\nd_check.Designer.cs">
+      <DependentUpon>nd_check.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PDE\nguoinhan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PDE\nguoinhan.Designer.cs">
+      <DependentUpon>nguoinhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PDE\noidungcheck.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PDE\noidungcheck.Designer.cs">
+      <DependentUpon>noidungcheck.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PDE\Taochecksheet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PDE\Taochecksheet.Designer.cs">
+      <DependentUpon>Taochecksheet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PDE\testsendmail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PDE\testsendmail.Designer.cs">
+      <DependentUpon>testsendmail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PDE\tinhtrangxuly.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PDE\tinhtrangxuly.Designer.cs">
+      <DependentUpon>tinhtrangxuly.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PDE\view_file.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PDE\view_file.Designer.cs">
+      <DependentUpon>view_file.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="ECN\cancel_ECN.resx">
+      <DependentUpon>cancel_ECN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\Create_tailieu.resx">
+      <DependentUpon>Create_tailieu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\Ds_ECN.resx">
+      <DependentUpon>Ds_ECN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\ds_tailieu.resx">
+      <DependentUpon>ds_tailieu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\ds_des.resx">
+      <DependentUpon>ds_des.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\F_Dangky.resx">
+      <DependentUpon>F_Dangky.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\F_hinhanh.resx">
+      <DependentUpon>F_hinhanh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\F_canxuly.resx">
+      <DependentUpon>F_canxuly.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\F_phanhoithongtin.resx">
+      <DependentUpon>F_phanhoithongtin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\F_Phathanhtailieu.resx">
+      <DependentUpon>F_Phathanhtailieu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\Partno.resx">
+      <DependentUpon>Partno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\suangaydukienapdung.resx">
+      <DependentUpon>suangaydukienapdung.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\thitruong.resx">
+      <DependentUpon>thitruong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\view_file_ecn.resx">
+      <DependentUpon>view_file_ecn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\xn_thitruong.resx">
+      <DependentUpon>xn_thitruong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="F_Login.resx">
+      <DependentUpon>F_Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="F_Main.resx">
+      <DependentUpon>F_Main.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ECN\F_Tiendo.resx">
+      <DependentUpon>F_Tiendo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Home\Dashboard.resx">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Home\Dashboard_MGup.resx">
+      <DependentUpon>Dashboard_MGup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PDE\ds_tailieuphathanh.resx">
+      <DependentUpon>ds_tailieuphathanh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PDE\F_CanxulyPDE.resx">
+      <DependentUpon>F_CanxulyPDE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PDE\nd_check.resx">
+      <DependentUpon>nd_check.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PDE\nguoinhan.resx">
+      <DependentUpon>nguoinhan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PDE\noidungcheck.resx">
+      <DependentUpon>noidungcheck.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PDE\Taochecksheet.resx">
+      <DependentUpon>Taochecksheet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PDE\testsendmail.resx">
+      <DependentUpon>testsendmail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PDE\tinhtrangxuly.resx">
+      <DependentUpon>tinhtrangxuly.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PDE\view_file.resx">
+      <DependentUpon>view_file.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Ecnfollow_TemporaryKey.pfx" />
+    <None Include="packages.config" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\voltage_20px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plus_1_week_40px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\data_pending_40px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\send_40px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\send_40px1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\create_40px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image_40px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image_25px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\attach_25px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add_25px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\remove_25px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\send_email_25px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cancel_25px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\send_file_25px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add_18px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save_20px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save_20px1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add_node_20px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\open_file_folder_20px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\checked_30px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\open_file_folder_30px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\people_30px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\import_30px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\transfer_30px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shipped_30px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye_25px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye_30px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\finish_flag_30px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\invisible_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu_40px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu_25px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search_20px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file_excel_25px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Capture.JPG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add_administrator_20px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add_subnode_20px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wait_30px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ok_30px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.6.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.6.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="icons8_check_document.ico" />
+    <None Include="Resources\open_pane_38px.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

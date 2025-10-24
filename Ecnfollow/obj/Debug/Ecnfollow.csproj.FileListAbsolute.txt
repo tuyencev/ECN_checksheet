@@ -1,0 +1,323 @@
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\Ecnfollow.exe.config
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\Ecnfollow.exe
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\Ecnfollow.pdb
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\SunnyUI.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\SunnyUI.Common.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.csproj.AssemblyReference.cache
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.F_Main.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.Properties.Resources.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.csproj.GenerateResource.cache
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.csproj.CoreCompileInputs.cache
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.csproj.CopyComplete
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.exe
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.pdb
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.F_canxuly.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.F_Tiendo.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.PDE.F_CanxulyPDE.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.Home.Dashboard.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.F_Phathanhtailieu.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.Partno.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.thitruong.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.Ds_ECN.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\AdvancedDataGridView.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.ds_tailieu.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.view_file_ecn.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.F_hinhanh.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.F_Login.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.ds_des.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.xn_thitruong.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.suangaydukienapdung.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.cancel_ECN.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.Create_tailieu.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\Microsoft.Win32.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\netstandard.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.AppContext.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Collections.Concurrent.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Collections.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Collections.NonGeneric.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Collections.Specialized.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.ComponentModel.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.ComponentModel.EventBasedAsync.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.ComponentModel.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.ComponentModel.TypeConverter.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Console.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Data.Common.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Diagnostics.Contracts.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Diagnostics.Debug.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Diagnostics.FileVersionInfo.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Diagnostics.Process.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Diagnostics.StackTrace.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Diagnostics.TextWriterTraceListener.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Diagnostics.Tools.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Diagnostics.TraceSource.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Diagnostics.Tracing.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Drawing.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Dynamic.Runtime.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Globalization.Calendars.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Globalization.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Globalization.Extensions.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.IO.Compression.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.IO.Compression.ZipFile.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.IO.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.IO.FileSystem.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.IO.FileSystem.DriveInfo.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.IO.FileSystem.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.IO.FileSystem.Watcher.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.IO.IsolatedStorage.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.IO.MemoryMappedFiles.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.IO.Pipes.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.IO.UnmanagedMemoryStream.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Linq.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Linq.Expressions.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Linq.Parallel.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Linq.Queryable.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Net.Http.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Net.NameResolution.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Net.NetworkInformation.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Net.Ping.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Net.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Net.Requests.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Net.Security.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Net.Sockets.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Net.WebHeaderCollection.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Net.WebSockets.Client.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Net.WebSockets.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.ObjectModel.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Reflection.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Reflection.Extensions.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Reflection.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Resources.Reader.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Resources.ResourceManager.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Resources.Writer.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Runtime.CompilerServices.VisualC.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Runtime.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Runtime.Extensions.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Runtime.Handles.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Runtime.InteropServices.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Runtime.Numerics.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Runtime.Serialization.Formatters.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Runtime.Serialization.Json.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Runtime.Serialization.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Runtime.Serialization.Xml.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Security.Claims.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Security.Cryptography.Algorithms.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Security.Cryptography.Csp.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Security.Cryptography.Encoding.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Security.Cryptography.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Security.Cryptography.X509Certificates.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Security.Principal.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Security.SecureString.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Text.Encoding.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Text.Encoding.Extensions.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Text.RegularExpressions.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Threading.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Threading.Overlapped.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Threading.Tasks.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Threading.Tasks.Parallel.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Threading.Thread.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Threading.ThreadPool.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Threading.Timer.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.ValueTuple.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Xml.ReaderWriter.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Xml.XDocument.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Xml.XmlDocument.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Xml.XmlSerializer.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Xml.XPath.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Xml.XPath.XDocument.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\EPPlus.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\EPPlus.Interfaces.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\EPPlus.System.Drawing.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Buffers.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.ComponentModel.Annotations.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Drawing.Common.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Memory.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Numerics.Vectors.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\EPPlus.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Buffers.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Drawing.Common.pdb
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Drawing.Common.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Memory.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Numerics.Vectors.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.csproj.SuggestedBindingRedirects.cache
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.exe.config
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.F_Dangky.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.PDE.nguoinhan.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.PDE.noidungcheck.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.PDE.Taochecksheet.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.PDE.nd_check.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.PDE.ds_tailieuphathanh.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.PDE.tinhtrangxuly.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.PDE.view_file.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\Ecnfollow.exe.manifest
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\bin\Debug\Ecnfollow.application
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.exe.manifest
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.application
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow\Ecnfollow\obj\Debug\Ecnfollow.ECN.F_phanhoithongtin.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\Ecnfollow.exe.config
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\Ecnfollow.exe.manifest
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\Ecnfollow.application
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\Ecnfollow.exe
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\Ecnfollow.pdb
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\Microsoft.Win32.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\netstandard.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.AppContext.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Collections.Concurrent.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Collections.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Collections.NonGeneric.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Collections.Specialized.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.ComponentModel.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.ComponentModel.EventBasedAsync.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.ComponentModel.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.ComponentModel.TypeConverter.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Console.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Data.Common.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Diagnostics.Contracts.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Diagnostics.Debug.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Diagnostics.FileVersionInfo.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Diagnostics.Process.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Diagnostics.StackTrace.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Diagnostics.TextWriterTraceListener.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Diagnostics.Tools.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Diagnostics.TraceSource.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Diagnostics.Tracing.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Drawing.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Dynamic.Runtime.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Globalization.Calendars.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Globalization.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Globalization.Extensions.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.IO.Compression.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.IO.Compression.ZipFile.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.IO.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.IO.FileSystem.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.IO.FileSystem.DriveInfo.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.IO.FileSystem.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.IO.FileSystem.Watcher.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.IO.IsolatedStorage.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.IO.MemoryMappedFiles.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.IO.Pipes.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.IO.UnmanagedMemoryStream.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Linq.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Linq.Expressions.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Linq.Parallel.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Linq.Queryable.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Net.Http.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Net.NameResolution.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Net.NetworkInformation.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Net.Ping.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Net.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Net.Requests.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Net.Security.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Net.Sockets.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Net.WebHeaderCollection.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Net.WebSockets.Client.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Net.WebSockets.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.ObjectModel.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Reflection.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Reflection.Extensions.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Reflection.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Resources.Reader.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Resources.ResourceManager.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Resources.Writer.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Runtime.CompilerServices.VisualC.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Runtime.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Runtime.Extensions.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Runtime.Handles.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Runtime.InteropServices.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Runtime.Numerics.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Runtime.Serialization.Formatters.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Runtime.Serialization.Json.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Runtime.Serialization.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Runtime.Serialization.Xml.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Security.Claims.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Security.Cryptography.Algorithms.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Security.Cryptography.Csp.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Security.Cryptography.Encoding.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Security.Cryptography.Primitives.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Security.Cryptography.X509Certificates.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Security.Principal.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Security.SecureString.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Text.Encoding.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Text.Encoding.Extensions.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Text.RegularExpressions.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Threading.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Threading.Overlapped.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Threading.Tasks.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Threading.Tasks.Parallel.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Threading.Thread.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Threading.ThreadPool.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Threading.Timer.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.ValueTuple.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Xml.ReaderWriter.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Xml.XDocument.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Xml.XmlDocument.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Xml.XmlSerializer.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Xml.XPath.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Xml.XPath.XDocument.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\AdvancedDataGridView.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\EPPlus.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\EPPlus.Interfaces.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\EPPlus.System.Drawing.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\SunnyUI.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Buffers.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.ComponentModel.Annotations.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Drawing.Common.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Memory.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Numerics.Vectors.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\SunnyUI.Common.dll
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\EPPlus.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Buffers.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Drawing.Common.pdb
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Drawing.Common.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Memory.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Numerics.Vectors.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.csproj.AssemblyReference.cache
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.csproj.SuggestedBindingRedirects.cache
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.exe.config
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.cancel_ECN.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.Create_tailieu.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.Ds_ECN.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.ds_tailieu.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.ds_des.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.F_Dangky.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.F_hinhanh.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.F_canxuly.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.F_phanhoithongtin.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.F_Phathanhtailieu.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.Partno.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.suangaydukienapdung.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.thitruong.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.view_file_ecn.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.ECN.xn_thitruong.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.F_Login.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.F_Main.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.F_Tiendo.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.Home.Dashboard.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.PDE.ds_tailieuphathanh.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.PDE.F_CanxulyPDE.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.PDE.nd_check.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.PDE.nguoinhan.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.PDE.noidungcheck.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.PDE.Taochecksheet.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.PDE.tinhtrangxuly.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.PDE.view_file.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.Properties.Resources.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.csproj.GenerateResource.cache
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.csproj.CoreCompileInputs.cache
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.exe.manifest
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.application
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.csproj.CopyComplete
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.exe
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.pdb
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.Home.Dashboard_MGup.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.PDE.testsendmail.resources
+D:\file các phần mềm\ECN_Control\Winform C#\Ecnfollow - Chinh sua 02042025\Ecnfollow\obj\Debug\Ecnfollow.TrustInfo.xml
